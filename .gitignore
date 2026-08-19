@@ -10,8 +10,10 @@ client_secret*.json
 venv/
 __pycache__/
 *.py[cod]
+agent.log
 
 # IDE & OS files
 .vscode/
 .idea/
 .DS_Store
+
