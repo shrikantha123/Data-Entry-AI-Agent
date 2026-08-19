@@ -4,7 +4,7 @@
 credentials/
 token.json
 client_secret*.json
-agent.log
+*.log
 
 # Python Virtual Environment & Cache
 .venv/
