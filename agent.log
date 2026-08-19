@@ -1,0 +1,478 @@
+2026-08-18 22:51:53,661 [INFO] src.service.gmail_service - Building Gmail service client (runs once).
+2026-08-18 22:51:54,710 [INFO] src.service.gmail_service - Gmail OAuth token refreshed.
+2026-08-18 22:51:54,723 [INFO] googleapiclient.discovery_cache - file_cache is only supported with oauth2client<4.0.0
+2026-08-18 22:51:54,787 [INFO] src.service.vision_service - Building Vision OCR service client (runs once).
+2026-08-18 22:51:54,802 [WARNING] src.service.vision_service - Vision credentials file not found at 'credentials\google_vision_credentials.json'. Vision OCR will use Application Default Credentials or fail.
+2026-08-18 22:51:57,684 [INFO] src.service.gemini_service - Building Gemini extraction service client (runs once).
+2026-08-18 22:51:57,686 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-18 22:51:57,736 [INFO] src.service.sheets_service - Google Sheets authenticated via OAuth token.
+2026-08-18 22:52:18,270 [INFO] src.service.vision_service - Building Vision OCR service client (runs once).
+2026-08-18 22:52:18,271 [WARNING] src.service.vision_service - Vision credentials file not found at 'credentials\google_vision_credentials.json'. Vision OCR will use Application Default Credentials or fail.
+2026-08-18 22:55:01,435 [INFO] src.service.vision_service - Building Vision OCR service client (runs once).
+2026-08-18 22:55:01,436 [INFO] src.service.vision_service - Vision credentials set from 'credentials\google_vision_credentials.json'.
+2026-08-18 22:55:01,634 [INFO] src.service.gemini_service - Building Gemini extraction service client (runs once).
+2026-08-19 09:57:09,273 [INFO] src.service.gmail_service - Building Gmail service client (runs once).
+2026-08-19 09:57:10,591 [INFO] src.service.gmail_service - Gmail OAuth token refreshed.
+2026-08-19 09:57:10,607 [INFO] googleapiclient.discovery_cache - file_cache is only supported with oauth2client<4.0.0
+2026-08-19 09:57:10,649 [INFO] src.service.vision_service - Building Vision OCR service client (runs once).
+2026-08-19 09:57:10,650 [INFO] src.service.vision_service - Vision credentials set from 'credentials\google_vision_credentials.json'.
+2026-08-19 09:57:10,840 [INFO] src.service.gemini_service - Building Gemini extraction service client (runs once).
+2026-08-19 09:57:10,840 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 09:57:10,841 [INFO] src.service.sheets_service - Google Sheets authenticated via OAuth token.
+2026-08-19 10:26:57,976 [INFO] src.service.gmail_service - Building Gmail service client (runs once).
+2026-08-19 10:26:57,991 [INFO] googleapiclient.discovery_cache - file_cache is only supported with oauth2client<4.0.0
+2026-08-19 10:26:57,995 [INFO] src.service.vision_service - Building Vision OCR service client (runs once).
+2026-08-19 10:26:57,995 [INFO] src.service.vision_service - Vision credentials set from 'credentials\google_vision_credentials.json'.
+2026-08-19 10:26:58,075 [INFO] src.service.gemini_service - Building Gemini extraction service client (runs once).
+2026-08-19 10:26:59,072 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 10:26:59,077 [INFO] src.service.sheets_service - Google Sheets authenticated via OAuth token.
+2026-08-19 10:36:22,897 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 10:36:22,899 [INFO] src.service.sheets_service - Google Sheets authenticated via OAuth token.
+2026-08-19 10:36:28,827 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 10:36:28,828 [INFO] src.service.sheets_service - Google Sheets authenticated via OAuth token.
+2026-08-19 10:36:29,363 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 10:36:29,365 [INFO] src.service.sheets_service - Google Sheets authenticated via OAuth token.
+2026-08-19 10:36:29,852 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 10:36:29,853 [INFO] src.service.sheets_service - Google Sheets authenticated via OAuth token.
+2026-08-19 10:36:30,112 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 10:36:30,113 [INFO] src.service.sheets_service - Google Sheets authenticated via OAuth token.
+2026-08-19 10:36:30,381 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 10:36:30,382 [INFO] src.service.sheets_service - Google Sheets authenticated via OAuth token.
+2026-08-19 10:36:30,615 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 10:36:30,616 [INFO] src.service.sheets_service - Google Sheets authenticated via OAuth token.
+2026-08-19 10:36:41,314 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 10:36:41,315 [INFO] src.service.sheets_service - Google Sheets authenticated via OAuth token.
+2026-08-19 10:36:44,875 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 10:36:44,875 [INFO] src.service.sheets_service - Google Sheets authenticated via OAuth token.
+2026-08-19 10:36:45,536 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 10:36:45,537 [INFO] src.service.sheets_service - Google Sheets authenticated via OAuth token.
+2026-08-19 10:36:45,957 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 10:36:45,958 [INFO] src.service.sheets_service - Google Sheets authenticated via OAuth token.
+2026-08-19 10:36:46,223 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 10:36:46,224 [INFO] src.service.sheets_service - Google Sheets authenticated via OAuth token.
+2026-08-19 10:36:46,577 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 10:36:46,578 [INFO] src.service.sheets_service - Google Sheets authenticated via OAuth token.
+2026-08-19 10:37:18,170 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 10:37:18,171 [INFO] src.service.sheets_service - Google Sheets authenticated via OAuth token.
+2026-08-19 10:37:45,131 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 10:37:45,132 [INFO] src.service.sheets_service - Google Sheets authenticated via OAuth token.
+2026-08-19 10:38:20,211 [INFO] src.service.gmail_service - Building Gmail service client (runs once).
+2026-08-19 10:38:20,221 [INFO] googleapiclient.discovery_cache - file_cache is only supported with oauth2client<4.0.0
+2026-08-19 10:38:20,227 [INFO] src.service.vision_service - Building Vision OCR service client (runs once).
+2026-08-19 10:38:20,228 [INFO] src.service.vision_service - Vision credentials set from 'credentials\google_vision_credentials.json'.
+2026-08-19 10:38:20,309 [INFO] src.service.gemini_service - Building Gemini extraction service client (runs once).
+2026-08-19 10:38:21,297 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 10:38:21,298 [INFO] src.service.sheets_service - Google Sheets authenticated via OAuth token.
+2026-08-19 10:40:23,683 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 10:40:23,684 [INFO] src.service.sheets_service - Google Sheets authenticated via OAuth token.
+2026-08-19 10:42:03,525 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 10:42:03,526 [INFO] src.service.sheets_service - Google Sheets authenticated via OAuth token.
+2026-08-19 10:44:00,724 [INFO] src.service.gmail_service - Building Gmail service client (runs once).
+2026-08-19 10:44:00,740 [INFO] googleapiclient.discovery_cache - file_cache is only supported with oauth2client<4.0.0
+2026-08-19 10:44:00,744 [INFO] src.service.vision_service - Building Vision OCR service client (runs once).
+2026-08-19 10:44:00,745 [INFO] src.service.vision_service - Vision credentials set from 'credentials\google_vision_credentials.json'.
+2026-08-19 10:44:00,823 [INFO] src.service.gemini_service - Building Gemini extraction service client (runs once).
+2026-08-19 10:44:01,763 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 10:44:01,764 [INFO] src.service.sheets_service - Google Sheets authenticated via OAuth token.
+2026-08-19 10:44:31,613 [INFO] src.service.gmail_service - Building Gmail service client (runs once).
+2026-08-19 10:44:31,622 [INFO] googleapiclient.discovery_cache - file_cache is only supported with oauth2client<4.0.0
+2026-08-19 10:44:31,627 [INFO] src.service.vision_service - Building Vision OCR service client (runs once).
+2026-08-19 10:44:31,629 [INFO] src.service.vision_service - Vision credentials set from 'credentials\google_vision_credentials.json'.
+2026-08-19 10:44:31,701 [INFO] src.service.gemini_service - Building Gemini extraction service client (runs once).
+2026-08-19 10:44:32,680 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 10:44:32,682 [INFO] src.service.sheets_service - Google Sheets authenticated via OAuth token.
+2026-08-19 10:45:25,865 [INFO] src.service.gmail_service - Building Gmail service client (runs once).
+2026-08-19 10:45:25,889 [INFO] googleapiclient.discovery_cache - file_cache is only supported with oauth2client<4.0.0
+2026-08-19 10:45:25,895 [INFO] src.service.vision_service - Building Vision OCR service client (runs once).
+2026-08-19 10:45:25,896 [INFO] src.service.vision_service - Vision credentials set from 'credentials\google_vision_credentials.json'.
+2026-08-19 10:45:25,971 [INFO] src.service.gemini_service - Building Gemini extraction service client (runs once).
+2026-08-19 10:45:26,974 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 10:45:26,983 [INFO] src.service.sheets_service - Google Sheets authenticated via OAuth token.
+2026-08-19 10:51:41,675 [INFO] src.service.gmail_service - Building Gmail service client (runs once).
+2026-08-19 10:51:41,686 [INFO] googleapiclient.discovery_cache - file_cache is only supported with oauth2client<4.0.0
+2026-08-19 10:51:41,689 [INFO] src.service.vision_service - Building Vision OCR service client (runs once).
+2026-08-19 10:51:41,690 [INFO] src.service.vision_service - Vision credentials set from 'credentials\google_vision_credentials.json'.
+2026-08-19 10:51:41,766 [INFO] src.service.gemini_service - Building Gemini extraction service client (runs once).
+2026-08-19 10:51:43,201 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 10:51:43,202 [INFO] src.service.sheets_service - Google Sheets authenticated via OAuth token.
+2026-08-19 10:56:43,186 [INFO] src.service.gmail_service - Building Gmail service client (runs once).
+2026-08-19 10:56:43,207 [WARNING] src.service.gmail_service - Failed to refresh Gmail token: HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001F4186BE900>: Failed to resolve 'oauth2.googleapis.com' ([Errno 11001] getaddrinfo failed)")). Starting new OAuth flow.
+2026-08-19 10:56:43,438 [INFO] google_auth_oauthlib.flow - Please visit this URL to authorize this application: https://accounts.google.com/o/oauth2/auth?response_type=code&client_id=985745731031-odl7pbnbelvhcjb3jv2qlqk47fgqisu4.apps.googleusercontent.com&redirect_uri=http%3A%2F%2Flocalhost%3A8080%2F&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fgmail.readonly+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fgmail.modify&state=QLPzXwu20uHlqkhmkFSk8wVjH6viHr&code_challenge=4KOhMVlU07IN4dUrjoxQQcopYzw7fBAcLhCvjFmhTFQ&code_challenge_method=S256&access_type=offline
+2026-08-19 11:00:21,954 [INFO] src.service.gmail_service - Building Gmail service client (runs once).
+2026-08-19 11:00:21,968 [WARNING] src.service.gmail_service - Failed to refresh Gmail token: HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000026893B6E660>: Failed to resolve 'oauth2.googleapis.com' ([Errno 11001] getaddrinfo failed)")). Starting new OAuth flow.
+2026-08-19 11:00:22,177 [INFO] google_auth_oauthlib.flow - Please visit this URL to authorize this application: https://accounts.google.com/o/oauth2/auth?response_type=code&client_id=985745731031-odl7pbnbelvhcjb3jv2qlqk47fgqisu4.apps.googleusercontent.com&redirect_uri=http%3A%2F%2Flocalhost%3A8080%2F&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fgmail.readonly+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fgmail.modify&state=raamvGt1L97zNdw60XEMnZziEDnMlE&code_challenge=hL8wQRjew-BE-zDWJPnwWOXdhb4a9IFOzGC0-DLY2mc&code_challenge_method=S256&access_type=offline
+2026-08-19 11:01:26,656 [INFO] google_auth_oauthlib.flow - "GET /?state=QLPzXwu20uHlqkhmkFSk8wVjH6viHr&iss=https%3A%2F%2Faccounts.google.com&code=4%2F0ATsMZqBF-BuhT8B8154hV5B6MuEJaQhIpIugyyEWqtGGJdPLp2JhYOB01I3AEIetPoo5wQ&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fgmail.modify+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fgmail.readonly HTTP/1.1" 200 65
+2026-08-19 11:01:26,668 [INFO] src.service.vision_service - Building Vision OCR service client (runs once).
+2026-08-19 11:01:26,669 [INFO] src.service.vision_service - Vision credentials set from 'credentials\google_vision_credentials.json'.
+2026-08-19 11:01:26,857 [INFO] src.service.gemini_service - Building Gemini extraction service client (runs once).
+2026-08-19 11:01:27,871 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 11:01:28,021 [INFO] src.service.sheets_service - Google Sheets authenticated via service account.
+2026-08-19 11:01:31,017 [INFO] src.service.sheets_service - Opened worksheet 'Sheet1'.
+2026-08-19 11:02:16,565 [INFO] src.service.gmail_service - Building Gmail service client (runs once).
+2026-08-19 11:02:17,664 [INFO] src.service.gmail_service - Gmail OAuth token refreshed.
+2026-08-19 11:02:17,671 [INFO] googleapiclient.discovery_cache - file_cache is only supported with oauth2client<4.0.0
+2026-08-19 11:02:29,267 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 11:02:29,268 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 11:02:30,861 [INFO] src.service.gmail_service - Found 0 unread messages matching query 'is:unread has:attachment'.
+2026-08-19 11:02:30,862 [INFO] src.service.orchestrator - Found 0 message(s) to process.
+2026-08-19 11:09:14,654 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 11:09:14,655 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 11:09:19,175 [INFO] src.service.gmail_service - Found 0 unread messages matching query 'is:unread has:attachment'.
+2026-08-19 11:09:19,185 [INFO] src.service.orchestrator - Found 0 message(s) to process.
+2026-08-19 11:09:37,870 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 11:09:37,871 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 11:09:38,370 [INFO] src.service.gmail_service - Found 0 unread messages matching query 'is:unread has:attachment'.
+2026-08-19 11:09:38,370 [INFO] src.service.orchestrator - Found 0 message(s) to process.
+2026-08-19 11:09:53,459 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 11:09:53,460 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 11:09:53,964 [INFO] src.service.gmail_service - Found 0 unread messages matching query 'is:unread has:attachment'.
+2026-08-19 11:09:53,965 [INFO] src.service.orchestrator - Found 0 message(s) to process.
+2026-08-19 11:11:37,676 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 11:11:37,676 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 11:12:32,562 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 11:12:32,563 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 11:12:33,310 [INFO] src.service.gmail_service - Found 0 unread messages matching query 'is:unread has:attachment'.
+2026-08-19 11:12:33,311 [INFO] src.service.orchestrator - Found 0 message(s) to process.
+2026-08-19 11:12:40,800 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 11:12:40,800 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 11:12:41,272 [INFO] src.service.gmail_service - Found 0 unread messages matching query 'is:unread has:attachment'.
+2026-08-19 11:12:41,273 [INFO] src.service.orchestrator - Found 0 message(s) to process.
+2026-08-19 11:17:08,558 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 11:17:08,559 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 11:17:10,425 [INFO] src.service.gmail_service - Found 2 unread messages matching query 'is:unread has:attachment'.
+2026-08-19 11:17:10,425 [INFO] src.service.orchestrator - Found 2 message(s) to process.
+2026-08-19 11:17:13,475 [INFO] src.service.gmail_service - Downloaded attachment 'file_00000000095c821189537abff64a160e.png' (1860948 bytes).
+2026-08-19 11:17:19,070 [WARNING] src.service.orchestrator - Skipping attachment 'file_00000000095c821189537abff64a160e.png' in message '1a0188ecfb0832f9': [VISION_OCR_ERROR] Vision API request failed during image OCR.
+2026-08-19 11:17:20,016 [INFO] src.service.gmail_service - Marked message '1a0188ecfb0832f9' as READ.
+2026-08-19 11:17:22,757 [INFO] src.service.gmail_service - Downloaded attachment 'file_00000000a4c8820bb9dbe0bc0c19cddc.png' (1840348 bytes).
+2026-08-19 11:17:27,548 [WARNING] src.service.orchestrator - Skipping attachment 'file_00000000a4c8820bb9dbe0bc0c19cddc.png' in message '1a0188ec63f631e6': [VISION_OCR_ERROR] Vision API request failed during image OCR.
+2026-08-19 11:17:28,265 [INFO] src.service.gmail_service - Marked message '1a0188ec63f631e6' as READ.
+2026-08-19 11:17:41,649 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 11:17:41,649 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 11:17:42,167 [INFO] src.service.gmail_service - Found 0 unread messages matching query 'is:unread has:attachment'.
+2026-08-19 11:17:42,167 [INFO] src.service.orchestrator - Found 0 message(s) to process.
+2026-08-19 11:18:45,533 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 11:18:45,533 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 11:18:46,093 [INFO] src.service.gmail_service - Found 0 unread messages matching query 'is:unread has:attachment'.
+2026-08-19 11:18:46,094 [INFO] src.service.orchestrator - Found 0 message(s) to process.
+2026-08-19 11:28:50,841 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 11:28:50,841 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 11:29:15,323 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 11:29:15,323 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 11:30:49,786 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 11:30:49,787 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 11:30:50,675 [INFO] src.service.gmail_service - Found 2 unread messages matching query 'is:unread has:attachment'.
+2026-08-19 11:30:50,676 [INFO] src.service.orchestrator - Found 2 message(s) to process.
+2026-08-19 11:30:52,195 [INFO] src.service.gmail_service - Downloaded attachment 'Today's Lab.pdf' (128308 bytes).
+2026-08-19 11:30:52,229 [WARNING] src.service.vision_service - pdf2image processing failed: Unable to get page count. Is poppler installed and in PATH?. Trying pdfplumber.
+2026-08-19 11:30:52,742 [INFO] src.service.vision_service - pdfplumber extracted 2517 characters from PDF.
+2026-08-19 11:30:52,762 [INFO] google_genai.models - AFC is enabled with max remote calls: 10.
+2026-08-19 11:30:53,567 [INFO] httpx - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-08-19 11:30:53,569 [WARNING] src.service.orchestrator - Skipping attachment 'Today's Lab.pdf' in message '1a0189929c0d19de': [GEMINI_EXTRACTION_ERROR] Gemini API call failed for file 'Today's Lab.pdf'.
+2026-08-19 11:30:54,516 [INFO] src.service.gmail_service - Marked message '1a0189929c0d19de' as READ.
+2026-08-19 11:30:56,118 [INFO] src.service.gmail_service - Downloaded attachment 'IMG-20260812-WA0075.pdf' (644228 bytes).
+2026-08-19 11:30:56,122 [WARNING] src.service.vision_service - pdf2image processing failed: Unable to get page count. Is poppler installed and in PATH?. Trying pdfplumber.
+2026-08-19 11:30:56,129 [INFO] src.service.vision_service - pdfplumber extracted 8 characters from PDF.
+2026-08-19 11:30:56,130 [INFO] src.service.orchestrator - No text extracted from 'IMG-20260812-WA0075.pdf'. Skipping Gemini.
+2026-08-19 11:30:56,843 [INFO] src.service.gmail_service - Marked message '1a01897424fd2830' as READ.
+2026-08-19 11:31:16,037 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 11:31:16,037 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 11:31:16,571 [INFO] src.service.gmail_service - Found 0 unread messages matching query 'is:unread has:attachment'.
+2026-08-19 11:31:16,572 [INFO] src.service.orchestrator - Found 0 message(s) to process.
+2026-08-19 11:49:06,293 [INFO] src.service.gmail_service - Building Gmail service client (runs once).
+2026-08-19 11:49:06,312 [INFO] googleapiclient.discovery_cache - file_cache is only supported with oauth2client<4.0.0
+2026-08-19 11:49:06,318 [INFO] src.service.vision_service - Building Vision OCR service client (runs once).
+2026-08-19 11:49:06,319 [INFO] src.service.vision_service - Vision credentials set from 'credentials\google_vision_credentials.json'.
+2026-08-19 11:49:06,451 [INFO] src.service.gemini_service - Building Gemini extraction service client (runs once).
+2026-08-19 11:49:07,668 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 11:49:07,747 [INFO] src.service.sheets_service - Google Sheets authenticated via service account.
+2026-08-19 11:49:10,922 [INFO] src.service.sheets_service - Opened worksheet 'Sheet1'.
+2026-08-19 11:49:10,929 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 11:49:10,930 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 11:49:12,203 [INFO] src.service.gmail_service - Found 0 unread messages matching query 'is:unread has:attachment'.
+2026-08-19 11:49:12,204 [INFO] src.service.orchestrator - Found 0 message(s) to process.
+2026-08-19 11:50:58,750 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 11:50:58,752 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 11:50:59,291 [INFO] src.service.gmail_service - Found 0 unread messages matching query 'is:unread has:attachment'.
+2026-08-19 11:50:59,292 [INFO] src.service.orchestrator - Found 0 message(s) to process.
+2026-08-19 11:51:31,372 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 11:51:31,372 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 11:51:31,932 [INFO] src.service.gmail_service - Found 1 unread messages matching query 'is:unread has:attachment'.
+2026-08-19 11:51:31,933 [INFO] src.service.orchestrator - Found 1 message(s) to process.
+2026-08-19 11:51:33,822 [INFO] src.service.gmail_service - Downloaded attachment 'Revaluation problem .pdf' (566111 bytes).
+2026-08-19 11:51:33,844 [WARNING] src.service.vision_service - pdf2image failed (Unable to get page count. Is poppler installed and in PATH?). Trying pypdfium2.
+2026-08-19 11:51:35,454 [WARNING] src.service.orchestrator - Skipping attachment 'Revaluation problem .pdf' in message '1a018ae1b0c666df': [VISION_OCR_ERROR] Vision API request failed during image OCR.
+2026-08-19 11:51:36,207 [INFO] src.service.gmail_service - Marked message '1a018ae1b0c666df' as READ.
+2026-08-19 12:04:48,666 [INFO] src.service.gmail_service - Building Gmail service client (runs once).
+2026-08-19 12:04:49,606 [INFO] src.service.gmail_service - Gmail OAuth token refreshed.
+2026-08-19 12:04:49,622 [INFO] googleapiclient.discovery_cache - file_cache is only supported with oauth2client<4.0.0
+2026-08-19 12:04:49,626 [INFO] src.service.vision_service - Building Vision OCR service client (runs once).
+2026-08-19 12:04:49,627 [INFO] src.service.vision_service - Vision credentials set from 'credentials\google_vision_credentials.json'.
+2026-08-19 12:04:49,704 [INFO] src.service.gemini_service - Building Gemini extraction service client (runs once).
+2026-08-19 12:04:50,830 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 12:04:50,941 [INFO] src.service.sheets_service - Google Sheets authenticated via service account.
+2026-08-19 12:04:54,591 [INFO] src.service.sheets_service - Opened worksheet 'Sheet1'.
+2026-08-19 12:04:54,593 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 12:04:54,594 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 12:04:55,860 [INFO] src.service.gmail_service - Found 0 unread messages matching query 'is:unread has:attachment'.
+2026-08-19 12:04:55,860 [INFO] src.service.orchestrator - Found 0 message(s) to process.
+2026-08-19 12:05:56,372 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 12:05:56,373 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 12:05:56,830 [INFO] src.service.gmail_service - Found 0 unread messages matching query 'is:unread has:attachment'.
+2026-08-19 12:05:56,831 [INFO] src.service.orchestrator - Found 0 message(s) to process.
+2026-08-19 12:09:34,394 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 12:09:34,397 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 12:09:35,185 [INFO] src.service.gmail_service - Found 2 unread messages matching query 'is:unread has:attachment'.
+2026-08-19 12:09:35,187 [INFO] src.service.orchestrator - Found 2 message(s) to process.
+2026-08-19 12:09:37,572 [WARNING] src.service.vision_service - pdf2image failed (Unable to get page count. Is poppler installed and in PATH?). Trying pypdfium2.
+2026-08-19 12:09:39,036 [INFO] src.service.vision_service - Vision OCR extracted 449 characters from image.
+2026-08-19 12:09:39,921 [INFO] src.service.vision_service - Vision OCR extracted 484 characters from image.
+2026-08-19 12:09:40,601 [INFO] src.service.vision_service - Vision OCR extracted 554 characters from image.
+2026-08-19 12:09:41,413 [INFO] src.service.vision_service - Vision OCR extracted 593 characters from image.
+2026-08-19 12:09:42,131 [INFO] src.service.vision_service - Vision OCR extracted 453 characters from image.
+2026-08-19 12:09:42,669 [INFO] src.service.vision_service - Vision OCR extracted 238 characters from image.
+2026-08-19 12:09:43,538 [INFO] src.service.vision_service - Vision OCR extracted 533 characters from image.
+2026-08-19 12:09:43,539 [INFO] src.service.vision_service - Processed PDF with 7 page(s) via pypdfium2 + Vision OCR.
+2026-08-19 12:09:43,573 [INFO] google_genai.models - AFC is enabled with max remote calls: 10.
+2026-08-19 12:09:44,215 [INFO] httpx - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-08-19 12:09:45,422 [INFO] src.service.gmail_service - Marked message '1a018be670944f36' as READ.
+2026-08-19 12:09:47,116 [INFO] src.service.gmail_service - Downloaded attachment 'Today's Lab.pdf' (128308 bytes).
+2026-08-19 12:09:47,120 [WARNING] src.service.vision_service - pdf2image failed (Unable to get page count. Is poppler installed and in PATH?). Trying pypdfium2.
+2026-08-19 12:09:47,927 [INFO] src.service.vision_service - Vision OCR extracted 1337 characters from image.
+2026-08-19 12:09:48,708 [INFO] src.service.vision_service - Vision OCR extracted 1177 characters from image.
+2026-08-19 12:09:48,709 [INFO] src.service.vision_service - Processed PDF with 2 page(s) via pypdfium2 + Vision OCR.
+2026-08-19 12:09:48,713 [INFO] google_genai.models - AFC is enabled with max remote calls: 10.
+2026-08-19 12:09:49,045 [INFO] httpx - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-08-19 12:09:49,049 [WARNING] src.service.orchestrator - Skipping attachment 'Today's Lab.pdf' in message '1a018bbc9c0ff5b8': [GEMINI_EXTRACTION_ERROR] Gemini API call failed for file 'Today's Lab.pdf'.
+2026-08-19 12:09:49,904 [INFO] src.service.gmail_service - Marked message '1a018bbc9c0ff5b8' as READ.
+2026-08-19 12:13:13,383 [INFO] src.service.gmail_service - Building Gmail service client (runs once).
+2026-08-19 12:13:13,399 [INFO] googleapiclient.discovery_cache - file_cache is only supported with oauth2client<4.0.0
+2026-08-19 12:13:13,404 [INFO] src.service.vision_service - Building Vision OCR service client (runs once).
+2026-08-19 12:13:13,405 [INFO] src.service.vision_service - Vision credentials set from 'credentials\google_vision_credentials.json'.
+2026-08-19 12:13:13,505 [INFO] src.service.gemini_service - Building Gemini extraction service client (runs once).
+2026-08-19 12:13:14,635 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 12:13:14,751 [INFO] src.service.sheets_service - Google Sheets authenticated via service account.
+2026-08-19 12:13:18,252 [INFO] src.service.sheets_service - Opened worksheet 'Sheet1'.
+2026-08-19 12:13:18,255 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 12:13:18,256 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 12:13:19,500 [INFO] src.service.gmail_service - Found 1 unread messages matching query 'is:unread has:attachment'.
+2026-08-19 12:13:19,500 [INFO] src.service.orchestrator - Found 1 message(s) to process.
+2026-08-19 12:13:22,084 [WARNING] src.service.vision_service - pdf2image failed (Unable to get page count. Is poppler installed and in PATH?). Trying pypdfium2.
+2026-08-19 12:13:23,559 [INFO] src.service.vision_service - Vision OCR extracted 449 characters from image.
+2026-08-19 12:13:24,386 [INFO] src.service.vision_service - Vision OCR extracted 484 characters from image.
+2026-08-19 12:13:25,091 [INFO] src.service.vision_service - Vision OCR extracted 554 characters from image.
+2026-08-19 12:13:25,808 [INFO] src.service.vision_service - Vision OCR extracted 593 characters from image.
+2026-08-19 12:13:26,703 [INFO] src.service.vision_service - Vision OCR extracted 453 characters from image.
+2026-08-19 12:13:27,243 [INFO] src.service.vision_service - Vision OCR extracted 238 characters from image.
+2026-08-19 12:13:27,994 [INFO] src.service.vision_service - Vision OCR extracted 533 characters from image.
+2026-08-19 12:13:27,995 [INFO] src.service.vision_service - Processed PDF with 7 page(s) via pypdfium2 + Vision OCR.
+2026-08-19 12:13:28,006 [INFO] google_genai.models - AFC is enabled with max remote calls: 10.
+2026-08-19 12:13:28,577 [INFO] httpx - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-08-19 12:13:29,374 [INFO] src.service.gmail_service - Marked message '1a018c23d96b24ae' as READ.
+2026-08-19 12:47:12,244 [INFO] src.service.gmail_service - Building Gmail service client (runs once).
+2026-08-19 12:47:12,296 [INFO] googleapiclient.discovery_cache - file_cache is only supported with oauth2client<4.0.0
+2026-08-19 12:47:12,355 [INFO] src.service.vision_service - Building Vision OCR service client (runs once).
+2026-08-19 12:47:12,357 [INFO] src.service.vision_service - Vision credentials set from 'credentials\google_vision_credentials.json'.
+2026-08-19 12:47:12,681 [INFO] src.service.gemini_service - Building Gemini extraction service client (runs once).
+2026-08-19 12:47:15,750 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 12:47:15,908 [INFO] src.service.sheets_service - Google Sheets authenticated via service account.
+2026-08-19 12:47:22,110 [INFO] src.service.sheets_service - Opened worksheet 'Sheet1'.
+2026-08-19 12:47:22,114 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 12:47:22,115 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 12:47:24,647 [INFO] src.service.gmail_service - Found 1 unread messages matching query 'is:unread has:attachment'.
+2026-08-19 12:47:24,648 [INFO] src.service.orchestrator - Found 1 message(s) to process.
+2026-08-19 12:47:27,965 [INFO] src.service.gmail_service - Downloaded attachment 'Biodiversity (ಜೀವ ವೈವಿಧ್ಯತೆ).pdf' (732602 bytes).
+2026-08-19 12:47:27,988 [WARNING] src.service.vision_service - pdf2image failed (Unable to get page count. Is poppler installed and in PATH?). Trying pypdfium2.
+2026-08-19 12:47:31,726 [INFO] src.service.vision_service - Vision OCR extracted 449 characters from image.
+2026-08-19 12:47:32,377 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 12:47:32,379 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 12:47:33,461 [INFO] src.service.gmail_service - Found 1 unread messages matching query 'is:unread has:attachment'.
+2026-08-19 12:47:33,462 [INFO] src.service.orchestrator - Found 1 message(s) to process.
+2026-08-19 12:47:33,496 [INFO] src.service.vision_service - Vision OCR extracted 484 characters from image.
+2026-08-19 12:47:34,942 [INFO] src.service.vision_service - Vision OCR extracted 554 characters from image.
+2026-08-19 12:47:35,841 [INFO] src.service.gmail_service - Downloaded attachment 'Biodiversity (ಜೀವ ವೈವಿಧ್ಯತೆ).pdf' (732602 bytes).
+2026-08-19 12:47:35,854 [WARNING] src.service.vision_service - pdf2image failed (Unable to get page count. Is poppler installed and in PATH?). Trying pypdfium2.
+2026-08-19 12:47:36,491 [INFO] src.service.vision_service - Vision OCR extracted 593 characters from image.
+2026-08-19 12:47:37,311 [INFO] src.service.vision_service - Vision OCR extracted 449 characters from image.
+2026-08-19 12:47:38,173 [INFO] src.service.vision_service - Vision OCR extracted 453 characters from image.
+2026-08-19 12:47:38,806 [INFO] src.service.vision_service - Vision OCR extracted 484 characters from image.
+2026-08-19 12:47:39,276 [INFO] src.service.vision_service - Vision OCR extracted 238 characters from image.
+2026-08-19 12:47:40,242 [INFO] src.service.vision_service - Vision OCR extracted 554 characters from image.
+2026-08-19 12:47:41,088 [INFO] src.service.vision_service - Vision OCR extracted 533 characters from image.
+2026-08-19 12:47:41,091 [INFO] src.service.vision_service - Processed PDF with 7 page(s) via pypdfium2 + Vision OCR.
+2026-08-19 12:47:41,218 [INFO] google_genai.models - AFC is enabled with max remote calls: 10.
+2026-08-19 12:47:41,825 [INFO] src.service.vision_service - Vision OCR extracted 593 characters from image.
+2026-08-19 12:47:44,722 [INFO] httpx - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-08-19 12:47:44,735 [WARNING] src.service.orchestrator - Skipping attachment 'Biodiversity (ಜೀವ ವೈವಿಧ್ಯತೆ).pdf' in message '1a018e0c6964e947': [GEMINI_EXTRACTION_ERROR] Gemini API call failed for file 'Biodiversity (ಜೀವ ವೈವಿಧ್ಯತೆ).pdf'.
+2026-08-19 12:47:45,487 [INFO] src.service.gmail_service - Marked message '1a018e0c6964e947' as READ.
+2026-08-19 12:47:46,106 [INFO] src.service.vision_service - Vision OCR extracted 453 characters from image.
+2026-08-19 12:47:47,669 [INFO] src.service.vision_service - Vision OCR extracted 238 characters from image.
+2026-08-19 12:47:49,834 [INFO] src.service.vision_service - Vision OCR extracted 533 characters from image.
+2026-08-19 12:47:49,836 [INFO] src.service.vision_service - Processed PDF with 7 page(s) via pypdfium2 + Vision OCR.
+2026-08-19 12:47:49,841 [INFO] google_genai.models - AFC is enabled with max remote calls: 10.
+2026-08-19 12:47:51,070 [INFO] httpx - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-08-19 12:47:51,079 [WARNING] src.service.orchestrator - Skipping attachment 'Biodiversity (ಜೀವ ವೈವಿಧ್ಯತೆ).pdf' in message '1a018e0c6964e947': [GEMINI_EXTRACTION_ERROR] Gemini API call failed for file 'Biodiversity (ಜೀವ ವೈವಿಧ್ಯತೆ).pdf'.
+2026-08-19 12:47:51,852 [INFO] src.service.gmail_service - Marked message '1a018e0c6964e947' as READ.
+2026-08-19 12:55:26,661 [INFO] src.service.gmail_service - Building Gmail service client (runs once).
+2026-08-19 12:55:26,829 [INFO] googleapiclient.discovery_cache - file_cache is only supported with oauth2client<4.0.0
+2026-08-19 12:55:26,906 [INFO] src.service.vision_service - Building Vision OCR service client (runs once).
+2026-08-19 12:55:26,964 [INFO] src.service.vision_service - Vision credentials set from 'credentials\google_vision_credentials.json'.
+2026-08-19 12:55:27,302 [INFO] src.service.gemini_service - Building Gemini extraction service client (runs once).
+2026-08-19 12:55:30,194 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 12:55:30,353 [INFO] src.service.sheets_service - Google Sheets authenticated via service account.
+2026-08-19 12:55:35,357 [INFO] src.service.sheets_service - Opened worksheet 'Sheet1'.
+2026-08-19 12:55:35,385 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 12:55:35,393 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 12:55:37,400 [INFO] src.service.gmail_service - Found 0 unread messages matching query 'is:unread has:attachment'.
+2026-08-19 12:55:37,401 [INFO] src.service.orchestrator - Found 0 message(s) to process.
+2026-08-19 12:56:06,577 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 12:56:06,579 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 12:56:07,075 [INFO] src.service.gmail_service - Found 0 unread messages matching query 'is:unread has:attachment'.
+2026-08-19 12:56:07,076 [INFO] src.service.orchestrator - Found 0 message(s) to process.
+2026-08-19 12:56:17,176 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 12:56:17,177 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 12:56:17,743 [INFO] src.service.gmail_service - Found 1 unread messages matching query 'is:unread has:attachment'.
+2026-08-19 12:56:17,745 [INFO] src.service.orchestrator - Found 1 message(s) to process.
+2026-08-19 12:56:19,642 [INFO] src.service.gmail_service - Downloaded attachment 'Biodiversity (ಜೀವ ವೈವಿಧ್ಯತೆ).pdf' (732602 bytes).
+2026-08-19 12:56:19,712 [WARNING] src.service.vision_service - pdf2image failed (Unable to get page count. Is poppler installed and in PATH?). Trying pypdfium2.
+2026-08-19 12:56:21,574 [INFO] src.service.vision_service - Vision OCR extracted 449 characters from image.
+2026-08-19 12:56:22,869 [INFO] src.service.vision_service - Vision OCR extracted 484 characters from image.
+2026-08-19 12:56:24,198 [INFO] src.service.vision_service - Vision OCR extracted 554 characters from image.
+2026-08-19 12:56:25,942 [INFO] src.service.vision_service - Vision OCR extracted 593 characters from image.
+2026-08-19 12:56:27,373 [INFO] src.service.vision_service - Vision OCR extracted 453 characters from image.
+2026-08-19 12:56:28,394 [INFO] src.service.vision_service - Vision OCR extracted 238 characters from image.
+2026-08-19 12:56:30,040 [INFO] src.service.vision_service - Vision OCR extracted 533 characters from image.
+2026-08-19 12:56:30,042 [INFO] src.service.vision_service - Processed PDF with 7 page(s) via pypdfium2 + Vision OCR.
+2026-08-19 12:56:30,111 [INFO] google_genai.models - AFC is enabled with max remote calls: 10.
+2026-08-19 12:56:31,672 [INFO] httpx - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-08-19 12:56:31,678 [WARNING] src.service.gemini_service - Gemini rate-limited (429) for 'Biodiversity (ಜೀವ ವೈವಿಧ್ಯತೆ).pdf' — attempt 1/5. Retrying in 2.3 s.
+2026-08-19 12:56:33,970 [INFO] google_genai.models - AFC is enabled with max remote calls: 10.
+2026-08-19 12:56:34,719 [INFO] httpx - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-08-19 12:56:34,726 [WARNING] src.service.gemini_service - Gemini rate-limited (429) for 'Biodiversity (ಜೀವ ವೈವಿಧ್ಯತೆ).pdf' — attempt 2/5. Retrying in 4.9 s.
+2026-08-19 12:56:39,642 [INFO] google_genai.models - AFC is enabled with max remote calls: 10.
+2026-08-19 12:56:40,475 [INFO] httpx - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-08-19 12:56:40,487 [WARNING] src.service.gemini_service - Gemini rate-limited (429) for 'Biodiversity (ಜೀವ ವೈವಿಧ್ಯತೆ).pdf' — attempt 3/5. Retrying in 7.1 s.
+2026-08-19 12:56:47,622 [INFO] google_genai.models - AFC is enabled with max remote calls: 10.
+2026-08-19 12:56:48,668 [INFO] httpx - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-08-19 12:56:48,677 [WARNING] src.service.gemini_service - Gemini rate-limited (429) for 'Biodiversity (ಜೀವ ವೈವಿಧ್ಯತೆ).pdf' — attempt 4/5. Retrying in 16.6 s.
+2026-08-19 12:57:05,321 [INFO] google_genai.models - AFC is enabled with max remote calls: 10.
+2026-08-19 12:57:06,145 [INFO] httpx - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-08-19 12:57:06,149 [WARNING] src.service.gemini_service - Gemini rate-limited (429) for 'Biodiversity (ಜೀವ ವೈವಿಧ್ಯತೆ).pdf' — attempt 5/5. Retrying in 24.1 s.
+2026-08-19 12:57:30,284 [INFO] google_genai.models - AFC is enabled with max remote calls: 10.
+2026-08-19 12:57:31,367 [INFO] httpx - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-08-19 12:57:31,374 [WARNING] src.service.orchestrator - Skipping attachment 'Biodiversity (ಜೀವ ವೈವಿಧ್ಯತೆ).pdf' in message '1a018e9cbac5d0a6': [GEMINI_EXTRACTION_ERROR] Gemini API call failed for file 'Biodiversity (ಜೀವ ವೈವಿಧ್ಯತೆ).pdf'.
+2026-08-19 12:57:32,289 [INFO] src.service.gmail_service - Marked message '1a018e9cbac5d0a6' as READ.
+2026-08-19 12:59:43,827 [INFO] src.service.gmail_service - Building Gmail service client (runs once).
+2026-08-19 12:59:43,845 [INFO] googleapiclient.discovery_cache - file_cache is only supported with oauth2client<4.0.0
+2026-08-19 12:59:43,855 [INFO] src.service.vision_service - Building Vision OCR service client (runs once).
+2026-08-19 12:59:43,860 [INFO] src.service.vision_service - Vision credentials set from 'credentials\google_vision_credentials.json'.
+2026-08-19 12:59:44,070 [INFO] src.service.gemini_service - Building Gemini extraction service client (runs once).
+2026-08-19 12:59:47,496 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 12:59:47,683 [INFO] src.service.sheets_service - Google Sheets authenticated via service account.
+2026-08-19 12:59:52,666 [INFO] src.service.sheets_service - Opened worksheet 'Sheet1'.
+2026-08-19 12:59:52,677 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 12:59:52,695 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 12:59:55,240 [INFO] src.service.gmail_service - Found 1 unread messages matching query 'is:unread has:attachment'.
+2026-08-19 12:59:55,241 [INFO] src.service.orchestrator - Found 1 message(s) to process.
+2026-08-19 12:59:57,664 [INFO] src.service.gmail_service - Downloaded attachment 'Biodiversity (ಜೀವ ವೈವಿಧ್ಯತೆ).pdf' (732602 bytes).
+2026-08-19 12:59:57,712 [WARNING] src.service.vision_service - pdf2image failed (Unable to get page count. Is poppler installed and in PATH?). Trying pypdfium2.
+2026-08-19 12:59:59,345 [INFO] src.service.vision_service - Vision OCR extracted 449 characters from image.
+2026-08-19 13:00:00,055 [INFO] src.service.vision_service - Vision OCR extracted 484 characters from image.
+2026-08-19 13:00:00,729 [INFO] src.service.vision_service - Vision OCR extracted 554 characters from image.
+2026-08-19 13:00:02,001 [INFO] src.service.vision_service - Vision OCR extracted 593 characters from image.
+2026-08-19 13:00:03,168 [INFO] src.service.vision_service - Vision OCR extracted 453 characters from image.
+2026-08-19 13:00:03,666 [INFO] src.service.vision_service - Vision OCR extracted 238 characters from image.
+2026-08-19 13:00:04,458 [INFO] src.service.vision_service - Vision OCR extracted 533 characters from image.
+2026-08-19 13:00:04,460 [INFO] src.service.vision_service - Processed PDF with 7 page(s) via pypdfium2 + Vision OCR.
+2026-08-19 13:00:04,493 [INFO] google_genai.models - AFC is enabled with max remote calls: 10.
+2026-08-19 13:00:09,166 [INFO] httpx - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-08-19 13:00:09,168 [WARNING] src.service.orchestrator - Skipping attachment 'Biodiversity (ಜೀವ ವೈವಿಧ್ಯತೆ).pdf' in message '1a018ed0a1c1d289': [GEMINI_EXTRACTION_ERROR] Gemini API call failed for file 'Biodiversity (ಜೀವ ವೈವಿಧ್ಯತೆ).pdf'.
+2026-08-19 13:00:09,873 [INFO] src.service.gmail_service - Marked message '1a018ed0a1c1d289' as READ.
+2026-08-19 13:03:20,767 [INFO] src.service.gmail_service - Building Gmail service client (runs once).
+2026-08-19 13:03:22,535 [INFO] src.service.gmail_service - Gmail OAuth token refreshed.
+2026-08-19 13:03:22,567 [INFO] googleapiclient.discovery_cache - file_cache is only supported with oauth2client<4.0.0
+2026-08-19 13:03:22,595 [INFO] src.service.vision_service - Building Vision OCR service client (runs once).
+2026-08-19 13:03:22,633 [INFO] src.service.vision_service - Vision credentials set from 'credentials\google_vision_credentials.json'.
+2026-08-19 13:03:22,895 [INFO] src.service.gemini_service - Building Gemini extraction service client (runs once).
+2026-08-19 13:03:25,654 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 13:03:25,788 [INFO] src.service.sheets_service - Google Sheets authenticated via service account.
+2026-08-19 13:03:30,488 [INFO] src.service.sheets_service - Opened worksheet 'Sheet1'.
+2026-08-19 13:03:30,495 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 13:03:30,497 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 13:03:32,942 [INFO] src.service.gmail_service - Found 1 unread messages matching query 'is:unread has:attachment'.
+2026-08-19 13:03:32,943 [INFO] src.service.orchestrator - Found 1 message(s) to process.
+2026-08-19 13:03:36,925 [INFO] src.service.gmail_service - Downloaded attachment 'Biodiversity (ಜೀವ ವೈವಿಧ್ಯತೆ).pdf' (732602 bytes).
+2026-08-19 13:03:36,957 [WARNING] src.service.vision_service - pdf2image failed (Unable to get page count. Is poppler installed and in PATH?). Trying pypdfium2.
+2026-08-19 13:03:40,733 [INFO] src.service.vision_service - Vision OCR extracted 449 characters from image.
+2026-08-19 13:03:43,553 [INFO] src.service.vision_service - Vision OCR extracted 484 characters from image.
+2026-08-19 13:03:45,188 [INFO] src.service.vision_service - Vision OCR extracted 554 characters from image.
+2026-08-19 13:03:47,082 [INFO] src.service.vision_service - Vision OCR extracted 593 characters from image.
+2026-08-19 13:03:49,604 [INFO] src.service.vision_service - Vision OCR extracted 453 characters from image.
+2026-08-19 13:03:50,658 [INFO] src.service.vision_service - Vision OCR extracted 238 characters from image.
+2026-08-19 13:03:52,815 [INFO] src.service.vision_service - Vision OCR extracted 533 characters from image.
+2026-08-19 13:03:52,817 [INFO] src.service.vision_service - Processed PDF with 7 page(s) via pypdfium2 + Vision OCR.
+2026-08-19 13:03:52,924 [INFO] google_genai.models - AFC is enabled with max remote calls: 10.
+2026-08-19 13:03:56,326 [INFO] httpx - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-08-19 13:03:56,346 [INFO] src.service.gemini_service - Gemini extracted invoice # from 'Biodiversity (ಜೀವ ವೈವಿಧ್ಯತೆ).pdf'.
+2026-08-19 13:03:57,930 [INFO] src.service.sheets_service - Appended invoice # to Google Sheet 'Sheet1'.
+2026-08-19 13:03:58,887 [INFO] src.service.gmail_service - Marked message '1a018f053638d047' as READ.
+2026-08-19 14:07:42,946 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 14:07:42,950 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 14:09:09,480 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 14:09:09,481 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 14:10:16,363 [INFO] src.service.gmail_service - Building Gmail service client (runs once).
+2026-08-19 14:10:18,159 [INFO] src.service.gmail_service - Gmail OAuth token refreshed.
+2026-08-19 14:10:18,180 [INFO] googleapiclient.discovery_cache - file_cache is only supported with oauth2client<4.0.0
+2026-08-19 14:10:18,198 [INFO] src.service.vision_service - Building Vision OCR service client (runs once).
+2026-08-19 14:10:18,200 [INFO] src.service.vision_service - Vision credentials set from 'credentials\google_vision_credentials.json'.
+2026-08-19 14:10:18,467 [INFO] src.service.gemini_service - Building Gemini extraction service client (runs once).
+2026-08-19 14:10:21,120 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 14:10:21,271 [INFO] src.service.sheets_service - Google Sheets authenticated via service account.
+2026-08-19 14:10:26,131 [INFO] src.service.sheets_service - Opened worksheet 'Sheet1'.
+2026-08-19 14:10:26,136 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 14:10:26,137 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 14:10:28,309 [INFO] src.service.gmail_service - Found 1 unread messages matching query 'is:unread has:attachment'.
+2026-08-19 14:10:28,310 [INFO] src.service.orchestrator - Found 1 message(s) to process.
+2026-08-19 14:10:29,572 [INFO] src.service.gmail_service - Downloaded attachment 'dummy_invoice.pdf' (23196 bytes).
+2026-08-19 14:10:29,623 [WARNING] src.service.vision_service - pdf2image failed (Unable to get page count. Is poppler installed and in PATH?). Trying pypdfium2.
+2026-08-19 14:10:31,619 [INFO] src.service.vision_service - Vision OCR extracted 336 characters from image.
+2026-08-19 14:10:31,621 [INFO] src.service.vision_service - Processed PDF with 1 page(s) via pypdfium2 + Vision OCR.
+2026-08-19 14:10:31,662 [INFO] google_genai.models - AFC is enabled with max remote calls: 10.
+2026-08-19 14:10:36,507 [INFO] httpx - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-08-19 14:10:36,523 [INFO] src.service.gemini_service - Gemini extracted invoice #INV-2026-00125 from 'dummy_invoice.pdf'.
+2026-08-19 14:10:37,936 [INFO] src.service.sheets_service - Appended invoice #INV-2026-00125 to Google Sheet 'Sheet1'.
+2026-08-19 14:10:38,805 [INFO] src.service.gmail_service - Marked message '1a0192ae128dfb3c' as READ.
+2026-08-19 14:46:19,682 [INFO] src.service.gmail_service - Building Gmail service client (runs once).
+2026-08-19 14:46:19,748 [INFO] googleapiclient.discovery_cache - file_cache is only supported with oauth2client<4.0.0
+2026-08-19 14:46:19,771 [INFO] src.service.vision_service - Building Vision OCR service client (runs once).
+2026-08-19 14:46:19,773 [INFO] src.service.vision_service - Vision credentials set from 'credentials\google_vision_credentials.json'.
+2026-08-19 14:46:20,043 [INFO] src.service.gemini_service - Building Gemini extraction service client (runs once).
+2026-08-19 14:46:23,169 [INFO] src.service.sheets_service - Building Google Sheets service client (runs once).
+2026-08-19 14:46:23,356 [INFO] src.service.sheets_service - Google Sheets authenticated via service account.
+2026-08-19 14:46:28,960 [INFO] src.service.sheets_service - Opened worksheet 'Sheet1'.
+2026-08-19 14:46:28,995 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 14:46:29,022 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 14:46:31,240 [INFO] src.service.gmail_service - Found 0 unread messages matching query 'is:unread has:attachment'.
+2026-08-19 14:46:31,242 [INFO] src.service.orchestrator - Found 0 message(s) to process.
+2026-08-19 14:48:46,417 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 14:48:46,419 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 14:48:46,992 [INFO] src.service.gmail_service - Found 0 unread messages matching query 'is:unread has:attachment'.
+2026-08-19 14:48:47,010 [INFO] src.service.orchestrator - Found 0 message(s) to process.
+2026-08-19 14:48:57,985 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 14:48:57,986 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 14:48:58,667 [INFO] src.service.gmail_service - Found 1 unread messages matching query 'is:unread has:attachment'.
+2026-08-19 14:48:58,670 [INFO] src.service.orchestrator - Found 1 message(s) to process.
+2026-08-19 14:48:59,999 [INFO] src.service.gmail_service - Downloaded attachment 'dummy_invoice.pdf' (23196 bytes).
+2026-08-19 14:49:00,489 [WARNING] src.service.vision_service - pdf2image failed (Unable to get page count. Is poppler installed and in PATH?). Trying pypdfium2.
+2026-08-19 14:49:01,748 [INFO] src.service.vision_service - Vision OCR extracted 336 characters from image.
+2026-08-19 14:49:01,750 [INFO] src.service.vision_service - Processed PDF with 1 page(s) via pypdfium2 + Vision OCR.
+2026-08-19 14:49:01,811 [INFO] google_genai.models - AFC is enabled with max remote calls: 10.
+2026-08-19 14:49:08,547 [INFO] httpx - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-08-19 14:49:08,565 [INFO] src.service.gemini_service - Gemini extracted invoice #INV-2026-00125 from 'dummy_invoice.pdf'.
+2026-08-19 14:49:09,933 [INFO] src.service.sheets_service - Wrote header row to sheet 'Sheet1'.
+2026-08-19 14:49:10,610 [INFO] src.service.sheets_service - Appended invoice #INV-2026-00125 to Google Sheet 'Sheet1'.
+2026-08-19 14:49:11,360 [INFO] src.service.gmail_service - Marked message '1a019510220b454f' as READ.
+2026-08-19 14:59:41,066 [INFO] src.router.agent_router - POST /api/v1/agent/trigger called.
+2026-08-19 14:59:41,071 [INFO] src.service.orchestrator - Pipeline started: scanning Gmail inbox.
+2026-08-19 14:59:42,146 [INFO] src.service.gmail_service - Found 0 unread messages matching query 'is:unread has:attachment'.
+2026-08-19 14:59:42,152 [INFO] src.service.orchestrator - Found 0 message(s) to process.

@@ -1,0 +1,31 @@
+# Requirements for Data Entry AI (FastAPI + Google Vision + Gemini + Gmail API + Google Sheets API)
+
+fastapi==0.95.1
+uvicorn==0.21.1
+httpx==0.24.1
+python-multipart==0.0.6
+aiofiles==23.1.0
+
+# Data validation
+pydantic==1.10.12
+pydantic-settings
+
+# Google APIs & Client Libraries
+google-api-python-client
+google-cloud-vision
+google-genai
+google-auth==2.20.0
+google-auth-oauthlib==1.2.0
+
+# Google Sheets helper
+gspread==5.8.0
+gspread-dataframe==3.3.1
+
+# File / document processing
+pandas
+openpyxl==3.1.2
+pdfplumber
+pdf2image==1.16.0
+
+# Utilities
+python-dotenv==1.0.0

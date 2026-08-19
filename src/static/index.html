@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexori | n8n Workflow Data Entry Agent</title>
+    <!-- Google Fonts & FontAwesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --bg-canvas: #f8fafc;
+            --text-dark: #0f172a;
+            --text-muted: #64748b;
+            --node-bg: rgba(255, 255, 255, 0.95);
+            --node-border: #cbd5e1;
+            --accent-orange: #ff6d5a;
+            --accent-blue: #3b82f6;
+            --accent-purple: #8b5cf6;
+            --accent-green: #10b981;
+            --shadow-node: 0 10px 30px -5px rgba(15, 23, 42, 0.08);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+        }
+
+        html, body {
+            width: 100%;
+            height: 100vh;
+            overflow: hidden;
+            background-color: var(--bg-canvas);
+        }
+
+        .workflow-container {
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            background-image: radial-gradient(circle, #cbd5e1 1.2px, transparent 1.2px);
+            background-size: 24px 24px;
+            position: relative;
+        }
+
+        /* Top Minimal Heading Header */
+        header.simple-header {
+            padding: 16px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid #e2e8f0;
+            z-index: 50;
+            flex-shrink: 0;
+        }
+
+        .heading-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text-dark);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .heading-title span.badge {
+            font-size: 11px;
+            font-weight: 600;
+            padding: 3px 10px;
+            border-radius: 12px;
+            background: #ffedd5;
+            color: #c2410c;
+        }
+
+        .btn-trigger {
+            background: var(--accent-orange);
+            color: #ffffff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 10px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 14px rgba(255, 109, 90, 0.3);
+            transition: all 0.25s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+
+        .btn-trigger:hover {
+            transform: translateY(-2px) scale(1.02);
+            box-shadow: 0 8px 24px rgba(255, 109, 90, 0.45);
+        }
+
+        .btn-trigger:active {
+            transform: translateY(0) scale(0.98);
+        }
+
+        .btn-trigger:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        /* Live timer badge */
+        #timerBadge {
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--accent-orange);
+            background: rgba(255,109,90,0.1);
+            border: 1px solid rgba(255,109,90,0.25);
+            padding: 4px 12px;
+            border-radius: 20px;
+            display: none;
+            align-items: center;
+            gap: 6px;
+            font-variant-numeric: tabular-nums;
+        }
+
+        /* Responsive Node Container (Flex layout instead of fixed positioning) */
+        .node-canvas-wrapper {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            overflow-x: auto;
+            position: relative;
+        }
+
+        .nodes-grid {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            position: relative;
+            z-index: 10;
+            padding: 20px 40px;
+        }
+
+        /* SVG Connection Lines */
+        svg.connections-layer {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .connection-path {
+            fill: none;
+            stroke: #cbd5e1;
+            stroke-width: 3px;
+            stroke-dasharray: 6 6;
+            animation: dash 20s linear infinite;
+        }
+
+        .connection-path.active {
+            stroke: var(--accent-orange);
+            stroke-width: 4px;
+            stroke-dasharray: none;
+        }
+
+        @keyframes dash {
+            to { stroke-dashoffset: -1000; }
+        }
+
+        .n8n-node {
+            width: 200px;
+            background: var(--node-bg);
+            border: 1.5px solid var(--node-border);
+            border-radius: 16px;
+            padding: 16px;
+            box-shadow: var(--shadow-node);
+            position: relative;
+            flex-shrink: 0;
+            transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+
+        .n8n-node:hover {
+            border-color: var(--accent-orange);
+            transform: translateY(-3px);
+            box-shadow: 0 16px 40px -5px rgba(15,23,42,0.14);
+        }
+
+        .n8n-node.processing {
+            border-color: var(--accent-orange);
+            box-shadow: 0 0 0 3px rgba(255,109,90,0.12), 0 0 30px rgba(255,109,90,0.2);
+            animation: node-glow 1.6s ease-in-out infinite;
+        }
+
+        @keyframes node-glow {
+            0%, 100% { box-shadow: 0 0 0 3px rgba(255,109,90,0.12), 0 0 20px rgba(255,109,90,0.15); }
+            50%       { box-shadow: 0 0 0 6px rgba(255,109,90,0.20), 0 0 40px rgba(255,109,90,0.30); }
+        }
+
+        .n8n-node.success {
+            border-color: var(--accent-green);
+            box-shadow: 0 0 20px rgba(16,185,129,0.15);
+            animation: node-success-flash 0.6s ease forwards;
+        }
+
+        @keyframes node-success-flash {
+            0%   { transform: scale(1); }
+            40%  { transform: scale(1.04); }
+            100% { transform: scale(1); }
+        }
+
+        .node-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 8px;
+        }
+
+        .node-icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            color: white;
+        }
+
+        .icon-gmail { background: #ea4335; }
+        .icon-vision { background: #4285f4; }
+        .icon-gemini { background: #9333ea; }
+        .icon-sheets { background: #34a853; }
+
+        .node-title {
+            font-weight: 700;
+            font-size: 13px;
+            color: var(--text-dark);
+        }
+
+        .node-subtitle {
+            font-size: 11px;
+            color: var(--text-muted);
+        }
+
+        .node-status-tag {
+            margin-top: 8px;
+            font-size: 11px;
+            font-weight: 600;
+            padding: 4px 8px;
+            border-radius: 6px;
+            background: #f1f5f9;
+            color: var(--text-muted);
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        /* Connecting Handles */
+        .handle {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: #ffffff;
+            border: 2px solid #64748b;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        .handle.left { left: -6px; }
+        .handle.right { right: -6px; }
+
+        /* Bottom Inspection Response Drawer (Flexible height layout) */
+        .response-drawer {
+            height: 260px;
+            background: #ffffff;
+            border-top: 1px solid #e2e8f0;
+            box-shadow: 0 -10px 30px rgba(0,0,0,0.05);
+            z-index: 40;
+            display: flex;
+            flex-direction: column;
+            flex-shrink: 0;
+        }
+
+        .drawer-header {
+            padding: 10px 20px;
+            background: #f8fafc;
+            border-bottom: 1px solid #e2e8f0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-shrink: 0;
+        }
+
+        .drawer-tabs {
+            display: flex;
+            gap: 8px;
+        }
+
+        .drawer-tab {
+            padding: 5px 12px;
+            border-radius: 6px;
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--text-muted);
+            cursor: pointer;
+            border: none;
+            background: transparent;
+        }
+
+        .drawer-tab.active {
+            background: #ffffff;
+            color: var(--text-dark);
+            box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+        }
+
+        .drawer-body {
+            flex: 1;
+            display: flex;
+            padding: 14px 20px;
+            gap: 16px;
+            overflow-x: auto;
+            overflow-y: hidden;
+            align-items: center;
+        }
+
+        /* Output Item Cards */
+        .record-card {
+            min-width: 280px;
+            max-width: 320px;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            flex-shrink: 0;
+        }
+
+        .record-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 700;
+            font-size: 12px;
+            color: var(--text-dark);
+        }
+
+        .file-type-badge {
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 10px;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .type-pdf { background: #fee2e2; color: #dc2626; }
+        .type-image { background: #dbeafe; color: #2563eb; }
+        .type-txt { background: #fef3c7; color: #d97706; }
+
+        .record-field {
+            display: flex;
+            justify-content: space-between;
+            font-size: 11px;
+            padding: 3px 0;
+            border-bottom: 1px dashed #e2e8f0;
+        }
+
+        .field-label { color: var(--text-muted); }
+        .field-val { font-weight: 600; color: var(--text-dark); }
+
+        .raw-json-viewer {
+            width: 100%;
+            height: 100%;
+            background: #0f172a;
+            color: #38bdf8;
+            border-radius: 8px;
+            padding: 12px;
+            font-family: 'Fira Code', monospace;
+            font-size: 11px;
+            overflow: auto;
+        }
+        /* Fun messages bar */
+        #funBar {
+            display: none;
+            align-items: center;
+            gap: 10px;
+            padding: 8px 24px;
+            background: rgba(255,109,90,0.04);
+            border-bottom: 1px solid rgba(255,109,90,0.12);
+            font-size: 12px;
+            color: #94a3b8;
+            animation: fadeIn 0.4s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-6px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        #funBar .fun-icon { color: var(--accent-orange); flex-shrink: 0; }
+        #funBar .fun-text { font-style: italic; }
+
+        /* Invoice preview in drawer */
+        .invoice-preview-wrap {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            height: 100%;
+            padding: 10px;
+            gap: 20px;
+        }
+
+        .invoice-img-frame {
+            position: relative;
+            height: 190px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+            flex-shrink: 0;
+            border: 1px solid #e2e8f0;
+        }
+
+        .invoice-img-frame img {
+            height: 100%;
+            width: auto;
+            display: block;
+            object-fit: cover;
+        }
+
+        /* Scan animation over invoice image */
+        .scan-line {
+            position: absolute;
+            left: 0; right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, rgba(59,130,246,0.8), transparent);
+            box-shadow: 0 0 12px rgba(59,130,246,0.6);
+            animation: scan-sweep 2s ease-in-out infinite;
+            pointer-events: none;
+        }
+
+        @keyframes scan-sweep {
+            0%   { top: 0%;   opacity: 1; }
+            90%  { top: 100%; opacity: 1; }
+            100% { top: 100%; opacity: 0; }
+        }
+
+        .invoice-fields {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            flex: 1;
+            max-width: 320px;
+        }
+
+        .inv-field {
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+            padding: 6px 10px;
+            border-radius: 6px;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            opacity: 0;
+            transform: translateX(10px);
+            transition: all 0.35s cubic-bezier(0.23,1,0.32,1);
+        }
+
+        .inv-field.visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .inv-field .if-label { color: var(--text-muted); }
+        .inv-field .if-value { font-weight: 600; color: var(--text-dark); }
+        .inv-field.total-row { background: #f0fdf4; border-color: #bbf7d0; }
+        .inv-field.total-row .if-value { color: var(--accent-green); font-size: 14px; }
+
+        .preview-placeholder {
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            color: var(--text-muted);
+            font-size: 13px;
+        }
+
+        .preview-placeholder i { font-size: 36px; opacity: 0.25; }
+
+        </style>
+</head>
+<body>
+
+    <div class="workflow-container">
+        
+        <!-- Header -->
+        <header class="simple-header">
+            <div class="heading-title">
+                <i class="fa-solid fa-diagram-project" style="color: var(--accent-orange);"></i>
+                Gmail Data Entry Workflow
+                <span class="badge">n8n Engine</span>
+            </div>
+            <div id="timerBadge">
+                <i class="fa-solid fa-clock"></i> <span id="timerVal">0s</span>
+            </div>
+            <button class="btn-trigger" id="btnExecute">
+                <i class="fa-solid fa-play"></i> Execute Workflow
+            </button>
+        </header>
+
+        <!-- Fun messages bar (hidden until running) -->
+        <div id="funBar">
+            <i class="fa-solid fa-robot fun-icon"></i>
+            <span class="fun-text" id="funText">Initializing pipeline...</span>
+        </div>
+
+        <!-- Canvas with flex nodes -->
+        <div class="node-canvas-wrapper">
+            <svg class="connections-layer" id="svgLayer"></svg>
+
+            <div class="nodes-grid">
+                
+                <!-- Node 1 -->
+                <div class="n8n-node" id="nodeGmail">
+                    <div class="handle right"></div>
+                    <div class="node-header">
+                        <div class="node-icon icon-gmail"><i class="fa-solid fa-envelope"></i></div>
+                        <div>
+                            <div class="node-title">Gmail Trigger</div>
+                            <div class="node-subtitle">Fetch Unread</div>
+                        </div>
+                    </div>
+                    <div class="node-status-tag" id="statusGmail">
+                        <i class="fa-solid fa-circle-dot"></i> Ready
+                    </div>
+                </div>
+
+                <!-- Node 2 -->
+                <div class="n8n-node" id="nodeVision">
+                    <div class="handle left"></div>
+                    <div class="handle right"></div>
+                    <div class="node-header">
+                        <div class="node-icon icon-vision"><i class="fa-solid fa-eye"></i></div>
+                        <div>
+                            <div class="node-title">Vision OCR</div>
+                            <div class="node-subtitle">PDF & Images</div>
+                        </div>
+                    </div>
+                    <div class="node-status-tag" id="statusVision">
+                        <i class="fa-solid fa-circle-dot"></i> Idle
+                    </div>
+                </div>
+
+                <!-- Node 3 -->
+                <div class="n8n-node" id="nodeGemini">
+                    <div class="handle left"></div>
+                    <div class="handle right"></div>
+                    <div class="node-header">
+                        <div class="node-icon icon-gemini"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                        <div>
+                            <div class="node-title">Gemini AI</div>
+                            <div class="node-subtitle">Schema Structurer</div>
+                        </div>
+                    </div>
+                    <div class="node-status-tag" id="statusGemini">
+                        <i class="fa-solid fa-circle-dot"></i> Idle
+                    </div>
+                </div>
+
+                <!-- Node 4 -->
+                <div class="n8n-node" id="nodeSheets">
+                    <div class="handle left"></div>
+                    <div class="node-header">
+                        <div class="node-icon icon-sheets"><i class="fa-solid fa-table"></i></div>
+                        <div>
+                            <div class="node-title">Google Sheets</div>
+                            <div class="node-subtitle">Append Row</div>
+                        </div>
+                    </div>
+                    <div class="node-status-tag" id="statusSheets">
+                        <i class="fa-solid fa-circle-dot"></i> Idle
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Bottom Response Drawer -->
+        <div class="response-drawer">
+            <div class="drawer-header">
+                <div class="drawer-tabs">
+                    <button class="drawer-tab active" id="tabExtracted">Extracted Records</button>
+                    <button class="drawer-tab" id="tabRawJson">Raw Response Payload</button>
+                    <button class="drawer-tab" id="tabPreview"><i class="fa-solid fa-file-image"></i> Invoice Preview</button>
+                </div>
+                <div style="font-size: 11px; color: var(--text-muted);" id="executionSummary">
+                    Click 'Execute Workflow' to process unread emails
+                </div>
+            </div>
+
+            <div class="drawer-body" id="recordsContainer">
+                <div style="margin: auto; color: var(--text-muted); font-size: 13px;">
+                    No workflow execution data yet. Click <b>Execute Workflow</b> to run.
+                </div>
+            </div>
+
+            <div class="drawer-body" id="rawJsonContainer" style="display: none;">
+                <pre class="raw-json-viewer" id="rawJsonText">// Raw execution response will appear here...</pre>
+            </div>
+
+            <div class="drawer-body" id="previewContainer" style="display: none; padding: 0;">
+                <div class="invoice-preview-wrap" id="previewWrap">
+                    <div class="preview-placeholder" id="previewPlaceholder">
+                        <i class="fa-solid fa-file-invoice"></i>
+                        <span>Invoice image will appear here after execution</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        // ── DOM refs ──────────────────────────────────────────────────
+        const btnExecute      = document.getElementById('btnExecute');
+        const svgLayer        = document.getElementById('svgLayer');
+        const nodeGmail       = document.getElementById('nodeGmail');
+        const nodeVision      = document.getElementById('nodeVision');
+        const nodeGemini      = document.getElementById('nodeGemini');
+        const nodeSheets      = document.getElementById('nodeSheets');
+        const statusGmail     = document.getElementById('statusGmail');
+        const statusVision    = document.getElementById('statusVision');
+        const statusGemini    = document.getElementById('statusGemini');
+        const statusSheets    = document.getElementById('statusSheets');
+        const recordsContainer= document.getElementById('recordsContainer');
+        const rawJsonContainer= document.getElementById('rawJsonContainer');
+        const previewContainer= document.getElementById('previewContainer');
+        const previewWrap     = document.getElementById('previewWrap');
+        const rawJsonText     = document.getElementById('rawJsonText');
+        const executionSummary= document.getElementById('executionSummary');
+        const tabExtracted    = document.getElementById('tabExtracted');
+        const tabRawJson      = document.getElementById('tabRawJson');
+        const tabPreview      = document.getElementById('tabPreview');
+        const funBar          = document.getElementById('funBar');
+        const funText         = document.getElementById('funText');
+        const timerBadge      = document.getElementById('timerBadge');
+        const timerVal        = document.getElementById('timerVal');
+
+        // ── Tab switching ─────────────────────────────────────────────
+        function showTab(name) {
+            tabExtracted.classList.toggle('active', name === 'extracted');
+            tabRawJson.classList.toggle('active',   name === 'json');
+            tabPreview.classList.toggle('active',   name === 'preview');
+            recordsContainer.style.display  = name === 'extracted' ? 'flex' : 'none';
+            rawJsonContainer.style.display  = name === 'json'      ? 'flex' : 'none';
+            previewContainer.style.display  = name === 'preview'   ? 'flex' : 'none';
+        }
+
+        tabExtracted.addEventListener('click', () => showTab('extracted'));
+        tabRawJson.addEventListener('click',   () => showTab('json'));
+        tabPreview.addEventListener('click',   () => showTab('preview'));
+
+        // ── SVG connections ───────────────────────────────────────────
+        function drawConnections() {
+            svgLayer.innerHTML = '';
+            const nodes = [nodeGmail, nodeVision, nodeGemini, nodeSheets];
+            const svgRect = svgLayer.getBoundingClientRect();
+
+            for (let i = 0; i < nodes.length - 1; i++) {
+                const rectA = nodes[i].getBoundingClientRect();
+                const rectB = nodes[i + 1].getBoundingClientRect();
+                const x1 = rectA.right - svgRect.left;
+                const y1 = rectA.top + rectA.height / 2 - svgRect.top;
+                const x2 = rectB.left - svgRect.left;
+                const y2 = rectB.top + rectB.height / 2 - svgRect.top;
+                const dx = (x2 - x1) / 2;
+                const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+                path.setAttribute('d', `M ${x1} ${y1} C ${x1+dx} ${y1}, ${x2-dx} ${y2}, ${x2} ${y2}`);
+                path.setAttribute('class', `connection-path line-${i}`);
+                path.setAttribute('id', `line${i}`);
+                svgLayer.appendChild(path);
+            }
+        }
+
+        window.addEventListener('resize', drawConnections);
+        setTimeout(drawConnections, 100);
+
+        // ── Fun messages ──────────────────────────────────────────────
+        const funMessages = [
+            { icon: 'robot',              text: 'AI is reading between the lines of your invoice...' },
+            { icon: 'magnifying-glass',   text: 'Vision OCR is scanning every pixel for numbers...' },
+            { icon: 'wand-magic-sparkles',text: 'Gemini is structuring your financial data...' },
+            { icon: 'bolt',               text: 'Processing at lightning speed — almost there!' },
+            { icon: 'brain',              text: 'Teaching the AI about your invoice layout...' },
+            { icon: 'mug-hot',            text: 'This usually takes ~30 s. Perfect time for a coffee! ☕' },
+            { icon: 'shield-check',       text: 'Validating extracted data against the schema...' },
+            { icon: 'chart-line',         text: 'Soon your invoice will be safely in Google Sheets!' },
+            { icon: 'star',               text: 'Fun fact: Gemini reads the whole page in one shot 🚀' },
+        ];
+        let funIdx = 0, funTimer = null;
+
+        function startFunMessages() {
+            funBar.style.display = 'flex';
+            const show = () => {
+                const msg = funMessages[funIdx % funMessages.length];
+                funBar.querySelector('.fun-icon').className = `fa-solid fa-${msg.icon} fun-icon`;
+                funText.textContent = msg.text;
+                funIdx++;
+            };
+            show();
+            funTimer = setInterval(show, 4500);
+        }
+
+        function stopFunMessages(finalMsg) {
+            clearInterval(funTimer);
+            if (finalMsg) {
+                funBar.querySelector('.fun-icon').className = 'fa-solid fa-check-circle fun-icon';
+                funBar.querySelector('.fun-icon').style.color = 'var(--accent-green)';
+                funText.textContent = finalMsg;
+            } else {
+                funBar.style.display = 'none';
+            }
+        }
+
+        // ── Live timer ────────────────────────────────────────────────
+        let timerInterval = null, timerStart = 0;
+
+        function startTimer() {
+            timerStart = Date.now();
+            timerBadge.style.display = 'flex';
+            timerInterval = setInterval(() => {
+                timerVal.textContent = ((Date.now() - timerStart) / 1000).toFixed(1) + 's';
+            }, 100);
+        }
+
+        function stopTimer() {
+            clearInterval(timerInterval);
+            timerBadge.style.display = 'none';
+        }
+
+        // ── Invoice preview renderer ──────────────────────────────────
+        function renderPreview(data) {
+            // Find first attachment that has a thumbnail
+            let thumb = null, rec = {}, filename = '';
+            for (const email of data.results) {
+                for (let i = 0; i < email.attachments.length; i++) {
+                    const att = email.attachments[i];
+                    if (att.thumbnail_b64) {
+                        thumb    = att.thumbnail_b64;
+                        filename = att.filename;
+                        rec      = email.extracted_records[i] || {};
+                        break;
+                    }
+                }
+                if (thumb) break;
+            }
+
+            previewWrap.innerHTML = '';
+
+            if (!thumb) {
+                previewWrap.innerHTML = `
+                    <div class="preview-placeholder">
+                        <i class="fa-solid fa-file-invoice"></i>
+                        <span>No image preview available for this attachment type</span>
+                    </div>`;
+                return;
+            }
+
+            // Build the image frame with scan overlay
+            const frame = document.createElement('div');
+            frame.className = 'invoice-img-frame';
+            frame.innerHTML = `
+                <img src="data:image/jpeg;base64,${thumb}" alt="${filename}" title="${filename}">
+                <div class="scan-line" id="scanLine"></div>`;
+
+            // Build extracted fields panel
+            const fields = document.createElement('div');
+            fields.className = 'invoice-fields';
+
+            const rows = [
+                { label: 'Invoice #',  value: rec.invoice_number  || '—' },
+                { label: 'Date',       value: rec.invoice_date    || '—' },
+                { label: 'Vendor',     value: rec.vendor_name     || '—' },
+                { label: 'Customer',   value: rec.customer_name   || '—' },
+                { label: 'Qty',        value: rec.quantity        ?? '—' },
+                { label: 'Unit Price', value: rec.unit_price      != null ? rec.unit_price : '—' },
+                { label: 'Tax',        value: rec.tax_amount      != null ? rec.tax_amount : '—' },
+                { label: '💰 Total',   value: (rec.currency || '') + ' ' + (rec.total_amount ?? '—'), isTotal: true },
+            ];
+
+            rows.forEach((r, i) => {
+                const div = document.createElement('div');
+                div.className = 'inv-field' + (r.isTotal ? ' total-row' : '');
+                div.innerHTML = `<span class="if-label">${r.label}</span><span class="if-value">${r.value}</span>`;
+                fields.appendChild(div);
+                // Staggered slide-in
+                setTimeout(() => div.classList.add('visible'), 400 + i * 90);
+            });
+
+            previewWrap.appendChild(frame);
+            previewWrap.appendChild(fields);
+
+            // Remove scan line after 3 s
+            setTimeout(() => {
+                const sl = document.getElementById('scanLine');
+                if (sl) sl.remove();
+            }, 3000);
+        }
+
+        // ── Main execute handler ──────────────────────────────────────
+        btnExecute.addEventListener('click', async () => {
+            btnExecute.disabled = true;
+            btnExecute.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Executing...';
+            startFunMessages();
+            startTimer();
+
+            nodeGmail.className  = 'n8n-node processing';
+            statusGmail.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Fetching...';
+
+            const line0 = document.getElementById('line0');
+            const line1 = document.getElementById('line1');
+            const line2 = document.getElementById('line2');
+            if (line0) line0.classList.add('active');
+
+            // Simulate intermediate node progress while awaiting response
+            const t1 = setTimeout(() => {
+                nodeGmail.className  = 'n8n-node processing';
+                statusGmail.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Downloading...';
+            }, 3500);
+            const t2 = setTimeout(() => {
+                nodeGmail.className   = 'n8n-node success';
+                statusGmail.innerHTML = '<i class="fa-solid fa-check" style="color:var(--accent-green)"></i> Messages Found';
+                nodeVision.className  = 'n8n-node processing';
+                statusVision.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> OCR Scanning...';
+                if (line1) line1.classList.add('active');
+            }, 7000);
+            const t3 = setTimeout(() => {
+                nodeVision.className  = 'n8n-node success';
+                statusVision.innerHTML = '<i class="fa-solid fa-check" style="color:var(--accent-green)"></i> Text Extracted';
+                nodeGemini.className  = 'n8n-node processing';
+                statusGemini.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Parsing AI...';
+                if (line2) line2.classList.add('active');
+            }, 20000);
+
+            try {
+                const response = await fetch('/api/v1/agent/trigger', { method: 'POST' });
+                const respText = await response.text();
+                [t1, t2, t3].forEach(clearTimeout);
+
+                if (!response.ok) {
+                    let errMsg = `HTTP ${response.status}: ${respText.substring(0, 150)}`;
+                    try {
+                        const errJson = JSON.parse(respText);
+                        errMsg = errJson.message || errJson.detail || JSON.stringify(errJson);
+                    } catch (e) {}
+                    throw new Error(errMsg);
+                }
+
+                const data = JSON.parse(respText);
+                const elapsed = ((Date.now() - timerStart) / 1000).toFixed(1);
+
+                // All nodes → success
+                nodeGmail.className   = 'n8n-node success';
+                statusGmail.innerHTML = '<i class="fa-solid fa-check" style="color:var(--accent-green)"></i> Messages Found';
+                nodeVision.className  = 'n8n-node success';
+                statusVision.innerHTML = '<i class="fa-solid fa-check" style="color:var(--accent-green)"></i> Text Extracted';
+                nodeGemini.className  = 'n8n-node success';
+                statusGemini.innerHTML = '<i class="fa-solid fa-check" style="color:var(--accent-green)"></i> Schema Validated';
+                nodeSheets.className  = 'n8n-node success';
+                statusSheets.innerHTML = '<i class="fa-solid fa-check" style="color:var(--accent-green)"></i> Rows Appended';
+
+                rawJsonText.innerText = JSON.stringify(data, null, 2);
+                renderRecords(data);
+                renderPreview(data);
+
+                stopTimer();
+                stopFunMessages(`✅ Done in ${elapsed}s — invoice saved to Google Sheets!`);
+                executionSummary.innerText =
+                    `Messages: ${data.total_messages_found} | Processed: ${data.total_messages_processed} | Time: ${elapsed}s`;
+
+            } catch (err) {
+                [t1, t2, t3].forEach(clearTimeout);
+                stopTimer();
+                stopFunMessages();
+                executionSummary.innerText = `Error: ${err.message}`;
+                rawJsonText.innerText = `Execution failed: ${err.message}`;
+                funBar.style.display = 'none';
+            } finally {
+                btnExecute.disabled = false;
+                btnExecute.innerHTML = '<i class="fa-solid fa-play"></i> Execute Workflow';
+            }
+        });
+
+        // ── Records renderer (unchanged logic, kept intact) ───────────
+        function renderRecords(data) {
+            recordsContainer.innerHTML = '';
+            let totalRecords = 0;
+
+            if (!data.results || data.results.length === 0) {
+                recordsContainer.innerHTML = '<div style="margin: auto; color: var(--text-muted); font-size: 13px;">No unread messages found matching Gmail search query.</div>';
+                return;
+            }
+
+            data.results.forEach(email => {
+                const attachments = email.attachments || [];
+                const records     = email.extracted_records || [];
+
+                attachments.forEach((att, idx) => {
+                    totalRecords++;
+                    const rec = records[idx] || {};
+                    const ext = att.filename.split('.').pop().toLowerCase();
+                    let badgeClass = 'type-txt';
+                    if (ext === 'pdf') badgeClass = 'type-pdf';
+                    if (['png','jpg','jpeg'].includes(ext)) badgeClass = 'type-image';
+
+                    const card = document.createElement('div');
+                    card.className = 'record-card';
+                    card.style.cssText = 'opacity:0; transform:translateY(10px); transition: all 0.4s cubic-bezier(0.23,1,0.32,1);';
+                    card.innerHTML = `
+                        <div class="record-header">
+                            <span><i class="fa-solid fa-paperclip"></i> ${att.filename}</span>
+                            <span class="file-type-badge ${badgeClass}">${ext}</span>
+                        </div>
+                        <div class="record-field">
+                            <span class="field-label">Vendor Name</span>
+                            <span class="field-val">${rec.vendor_name || 'N/A'}</span>
+                        </div>
+                        <div class="record-field">
+                            <span class="field-label">Invoice Date</span>
+                            <span class="field-val">${rec.invoice_date || 'N/A'}</span>
+                        </div>
+                        <div class="record-field">
+                            <span class="field-label">Total Amount</span>
+                            <span class="field-val" style="color:var(--accent-green);">$ ${rec.total_amount || 0.0}</span>
+                        </div>
+                        <div class="record-field">
+                            <span class="field-label">Sheets Status</span>
+                            <span class="field-val" style="color:var(--accent-blue);"><i class="fa-solid fa-table"></i> Appended</span>
+                        </div>`;
+                    recordsContainer.appendChild(card);
+                    // Animate card in with stagger
+                    setTimeout(() => {
+                        card.style.opacity = '1';
+                        card.style.transform = 'translateY(0)';
+                    }, 80 + idx * 120);
+                });
+            });
+
+            executionSummary.innerText =
+                `Total messages: ${data.total_messages_found} | Extracted ${totalRecords} file record(s) to Google Sheets`;
+        }
+    </script>
+</body>
+</html>
+

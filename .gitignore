@@ -1,0 +1,17 @@
+# Secrets & Credentials (NEVER COMMIT TO GIT)
+.env
+*.json
+credentials/
+token.json
+client_secret*.json
+
+# Python Virtual Environment & Cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
