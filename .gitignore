@@ -4,16 +4,16 @@
 credentials/
 token.json
 client_secret*.json
+agent.log
 
 # Python Virtual Environment & Cache
 .venv/
 venv/
 __pycache__/
 *.py[cod]
-agent.log
-
 # IDE & OS files
 .vscode/
 .idea/
 .DS_Store
+
 
